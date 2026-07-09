@@ -1,0 +1,1376 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Defeso Eleitoral 2026 - Guia Visual Expofeira</title>
+  <style>
+    :root {
+      --green: #51df43;
+      --forest: #165c34;
+      --forest-2: #0e3f2b;
+      --blue: #0639f4;
+      --navy: #0817a8;
+      --sky: #239df1;
+      --ink: #102018;
+      --muted: #5a6b63;
+      --paper: #f6fbf7;
+      --line: #d7e6dc;
+      --warn: #f5b14b;
+      --danger: #e9564f;
+      --ok: #2f9e57;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #eaf3ee;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.35;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .page {
+      width: min(1480px, calc(100% - 32px));
+      margin: 18px auto 48px;
+      background: var(--paper);
+      border: 1px solid rgba(16, 32, 24, 0.14);
+      box-shadow: 0 24px 70px rgba(7, 23, 40, 0.16);
+      overflow: hidden;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 420px;
+      padding: 34px 42px 36px;
+      background: var(--forest-2);
+      color: var(--white);
+      isolation: isolate;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .hero::before {
+      background:
+        linear-gradient(112deg, rgba(81, 223, 67, 0.96) 0 28%, transparent 28.2%),
+        linear-gradient(64deg, transparent 0 55%, rgba(35, 157, 241, 0.88) 55.2% 73%, transparent 73.2%),
+        linear-gradient(90deg, transparent 0 50%, rgba(6, 57, 244, 0.85) 50.2% 100%);
+      opacity: 0.92;
+    }
+
+    .hero::after {
+      width: 34%;
+      left: auto;
+      background: var(--navy);
+      clip-path: polygon(24% 0, 100% 0, 100% 100%, 0 100%);
+      opacity: 0.92;
+    }
+
+    .hero-top {
+      display: grid;
+      grid-template-columns: minmax(320px, 560px) 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .logo-wrap {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      padding: 16px 18px;
+      max-width: 560px;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: auto;
+    }
+
+    .hero-copy {
+      max-width: 760px;
+      margin-left: auto;
+      text-align: right;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(42px, 5vw, 82px);
+      line-height: 0.96;
+      letter-spacing: 0;
+      max-width: 760px;
+    }
+
+    .hero-subtitle {
+      margin: 18px 0 0 auto;
+      max-width: 690px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: clamp(18px, 1.8vw, 26px);
+      font-weight: 700;
+    }
+
+    .source-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 8px 12px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--forest-2);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .hero-alert {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 18px;
+      align-items: center;
+      margin-top: 52px;
+      padding: 20px 22px;
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--ink);
+      border-left: 9px solid var(--green);
+      max-width: 980px;
+    }
+
+    .hero-alert strong {
+      display: block;
+      font-size: 20px;
+      line-height: 1.15;
+    }
+
+    .hero-alert p {
+      margin: 4px 0 0;
+      color: #24372d;
+      font-size: 15px;
+    }
+
+    .alert-date {
+      display: grid;
+      place-items: center;
+      min-height: 76px;
+      background: var(--blue);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 900;
+      text-align: center;
+      line-height: 1.05;
+    }
+
+    .band {
+      padding: 34px 42px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .band.dark {
+      background: var(--forest-2);
+      color: var(--white);
+      border-bottom: 0;
+    }
+
+    .band.blue {
+      background: var(--blue);
+      color: var(--white);
+      border-bottom: 0;
+    }
+
+    .band-title {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      margin: 0;
+      color: inherit;
+      font-size: clamp(26px, 3vw, 46px);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      color: inherit;
+      font-size: 22px;
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    .section-note {
+      margin: 0;
+      max-width: 590px;
+      color: var(--muted);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .dark .section-note,
+    .blue .section-note {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(120px, 1fr));
+      gap: 0;
+      position: relative;
+      margin-top: 10px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 4%;
+      right: 4%;
+      top: 38px;
+      height: 8px;
+      background: linear-gradient(90deg, var(--green), var(--sky), var(--blue));
+    }
+
+    .time-item {
+      position: relative;
+      padding: 0 10px;
+      min-height: 158px;
+      text-align: center;
+    }
+
+    .time-dot {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      margin: 21px auto 16px;
+      border: 8px solid var(--paper);
+      background: var(--green);
+      color: var(--forest-2);
+      font-weight: 900;
+      box-shadow: 0 0 0 3px rgba(16, 32, 24, 0.12);
+      position: relative;
+      z-index: 1;
+    }
+
+    .time-item:nth-child(n+4) .time-dot {
+      background: var(--sky);
+      color: var(--white);
+    }
+
+    .time-date {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--forest-2);
+    }
+
+    .time-text {
+      margin: 0;
+      color: #3a4d43;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .decision-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .decision-card {
+      min-height: 174px;
+      padding: 22px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 8px;
+    }
+
+    .decision-number {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      margin-bottom: 18px;
+      background: var(--green);
+      color: var(--forest-2);
+      font-weight: 900;
+      font-size: 20px;
+    }
+
+    .decision-card h3 {
+      font-size: 19px;
+      text-transform: uppercase;
+    }
+
+    .decision-card p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 15px;
+    }
+
+    .formula {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 24px;
+      padding: 18px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 900;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .plus {
+      color: var(--green);
+      font-size: 24px;
+    }
+
+    .risk {
+      background: var(--danger);
+      color: var(--white);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    .traffic {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .traffic-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 8px solid var(--ok);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .traffic-card.caution {
+      border-top-color: var(--warn);
+    }
+
+    .traffic-card.no {
+      border-top-color: var(--danger);
+    }
+
+    .traffic-head {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .traffic-head strong {
+      display: block;
+      color: var(--ink);
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .traffic-head span {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    .traffic-card ul {
+      padding: 16px 22px 20px 38px;
+      color: #2e4036;
+      font-size: 15px;
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .topic {
+      display: grid;
+      grid-template-columns: 70px 1fr;
+      gap: 18px;
+      min-height: 238px;
+      padding: 22px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .topic-mark {
+      display: grid;
+      place-items: center;
+      height: 70px;
+      background: var(--forest-2);
+      color: var(--green);
+      font-size: 26px;
+      font-weight: 900;
+    }
+
+    .topic h3 {
+      color: var(--forest-2);
+    }
+
+    .topic p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .split-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .mini-title {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 5px 8px;
+      color: var(--white);
+      background: var(--ok);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .mini-title.no {
+      background: var(--danger);
+    }
+
+    .split-list ul {
+      font-size: 13px;
+      color: #273b31;
+    }
+
+    .examples {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .example-column {
+      padding: 22px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+    }
+
+    .example-column h3 {
+      color: var(--white);
+    }
+
+    .quote-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .quote-list li {
+      margin: 10px 0;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.12);
+      border-left: 5px solid var(--green);
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 700;
+    }
+
+    .example-column.no .quote-list li {
+      border-left-color: #ffb0a9;
+    }
+
+    .workflow {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      min-height: 170px;
+      padding: 18px 16px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      counter-increment: step;
+    }
+
+    .step::before {
+      content: counter(step);
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 16px;
+      background: var(--blue);
+      color: var(--white);
+      font-weight: 900;
+    }
+
+    .step strong {
+      display: block;
+      color: var(--forest-2);
+      font-size: 17px;
+      line-height: 1.1;
+    }
+
+    .step p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 16px;
+      margin-top: 10px;
+    }
+
+    .check-item {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+      align-items: start;
+      padding: 14px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      min-height: 74px;
+    }
+
+    .check-number {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      background: var(--sky);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .check-item strong {
+      display: block;
+      color: var(--forest-2);
+      font-size: 15px;
+      line-height: 1.2;
+    }
+
+    .check-item span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .sanctions {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 18px;
+    }
+
+    .sanction-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .sanction {
+      padding: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 8px;
+      min-height: 122px;
+    }
+
+    .sanction strong {
+      display: block;
+      color: var(--white);
+      font-size: 17px;
+    }
+
+    .sanction span {
+      display: block;
+      margin-top: 7px;
+      color: rgba(255, 255, 255, 0.77);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .channels {
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      border-radius: 8px;
+    }
+
+    .channels h3 {
+      color: var(--forest-2);
+    }
+
+    .channel {
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .channel:first-of-type {
+      border-top: 0;
+    }
+
+    .channel strong {
+      display: block;
+      color: var(--forest-2);
+      font-size: 16px;
+    }
+
+    .channel span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .footer {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+      padding: 28px 42px;
+      background: #ffffff;
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-logo {
+      background: var(--forest-2);
+      padding: 18px;
+    }
+
+    .footer p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .small-source {
+      margin-top: 12px;
+      color: #6a7a72;
+      font-size: 12px;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-top,
+      .sanctions,
+      .topics,
+      .examples,
+      .footer {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-copy {
+        margin-left: 0;
+        text-align: left;
+      }
+
+      .source-row {
+        justify-content: flex-start;
+      }
+
+      .timeline,
+      .decision-grid,
+      .traffic,
+      .workflow {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .timeline::before {
+        display: none;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: 100%;
+        margin: 0;
+        border: 0;
+      }
+
+      .hero,
+      .band,
+      .footer {
+        padding: 26px 20px;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-alert,
+      .topic,
+      .check-item {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline,
+      .decision-grid,
+      .traffic,
+      .split-list,
+      .workflow,
+      .check-grid,
+      .sanction-list {
+        grid-template-columns: 1fr;
+      }
+
+      .band-title {
+        display: block;
+      }
+
+      .section-note {
+        margin-top: 10px;
+      }
+    }
+
+    @page {
+      size: A3 landscape;
+      margin: 10mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .band,
+      .hero,
+      .footer {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-top">
+        <div class="logo-wrap">
+          <img src="assets/expofeira-logo-horizontal-color.png" alt="Marca Expofeira 2026">
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Guia visual estático - Cartilha Casa Civil / SECOM-AP</p>
+          <h1 id="page-title">Defeso Eleitoral 2026</h1>
+          <p class="hero-subtitle">Comunicação institucional, redes sociais, contratos e materiais da Expofeira durante o período vedado.</p>
+          <div class="source-row" aria-label="Dados principais">
+            <span class="pill">4 jul. a 25 out. 2026</span>
+            <span class="pill">Art. 73, VI, "b" - Lei 9.504/1997</span>
+            <span class="pill">Res.-TSE 23.757/2026</span>
+            <span class="pill">Leitura e impressão</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-alert">
+        <div class="alert-date">ALERTA</div>
+        <div>
+          <strong>Não importa quando o conteúdo foi produzido ou autorizado.</strong>
+          <p>Se estiver publicado, afixado, distribuído, impulsionado, mantido no ar ou em exibição durante o defeso eleitoral, deve estar adequado às regras da cartilha.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="timeline-title">
+      <div class="band-title">
+        <h2 id="timeline-title">Linha Do Tempo De Cautela</h2>
+        <p class="section-note">Use a data de exposição pública como referência: publicar, manter acessível, afixar, distribuir ou exibir.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="time-item">
+          <div class="time-dot">1</div>
+          <strong class="time-date">1º jan.</strong>
+          <p class="time-text">Começam as vedações anuais: brindes e distribuição gratuita de bens; despesas de publicidade passam a exigir controle de teto.</p>
+        </div>
+        <div class="time-item">
+          <div class="time-dot">2</div>
+          <strong class="time-date">30 jun.</strong>
+          <p class="time-text">Fecha o teto do 1º semestre; marca de governo deve sair do digital conforme o cronograma da cartilha.</p>
+        </div>
+        <div class="time-item">
+          <div class="time-dot">3</div>
+          <strong class="time-date">3 jul.</strong>
+          <p class="time-text">Prazo operacional para revisar perfis, recolher materiais promocionais e preparar canais neutros.</p>
+        </div>
+        <div class="time-item">
+          <div class="time-dot">4</div>
+          <strong class="time-date">4 jul.</strong>
+          <p class="time-text">Começa o trimestre vedado: publicidade institucional só em hipóteses excepcionais autorizadas.</p>
+        </div>
+        <div class="time-item">
+          <div class="time-dot">5</div>
+          <strong class="time-date">4 out.</strong>
+          <p class="time-text">1º turno. Se não houver segundo turno aplicável, parte das vedações se encerra com a eleição.</p>
+        </div>
+        <div class="time-item">
+          <div class="time-dot">6</div>
+          <strong class="time-date">25 out.</strong>
+          <p class="time-text">Horizonte conservador indicado pela cartilha para eventual 2º turno e fim da vedação prorrogada.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark" aria-labelledby="decision-title">
+      <div class="band-title">
+        <h2 id="decision-title">Teste Rápido Antes De Qualquer Peça</h2>
+        <p class="section-note">As 4 perguntas que definem se a comunicação entra na zona de risco do defeso.</p>
+      </div>
+
+      <div class="decision-grid">
+        <article class="decision-card">
+          <div class="decision-number">1</div>
+          <h3>É conteúdo público?</h3>
+          <p>Divulga atos, programas, obras, serviços ou campanhas do órgão?</p>
+        </article>
+        <article class="decision-card">
+          <div class="decision-number">2</div>
+          <h3>A origem é pública?</h3>
+          <p>É custeado com recursos públicos ou difundido em canal oficial? Custo zero não descaracteriza.</p>
+        </article>
+        <article class="decision-card">
+          <div class="decision-number">3</div>
+          <h3>Haverá exposição?</h3>
+          <p>Será veiculado, distribuído, afixado, publicado ou mantido acessível ao público?</p>
+        </article>
+        <article class="decision-card">
+          <div class="decision-number">4</div>
+          <h3>Quando?</h3>
+          <p>Até 3/7 há margem operacional. De 4/7 em diante, só exceções e conteúdo estritamente informativo.</p>
+        </article>
+      </div>
+
+      <div class="formula">
+        <span>conteúdo público</span>
+        <span class="plus">+</span>
+        <span>origem pública</span>
+        <span class="plus">+</span>
+        <span>exposição pública</span>
+        <span class="plus">+</span>
+        <span>período vedado</span>
+        <span class="risk">conduta vedada objetiva</span>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="traffic-title">
+      <div class="band-title">
+        <h2 id="traffic-title">Semáforo De Decisão</h2>
+        <p class="section-note">Leitura de primeira camada para equipes de comunicação, cerimonial, contratos e gestores de canais.</p>
+      </div>
+
+      <div class="traffic">
+        <article class="traffic-card">
+          <div class="traffic-head">
+            <strong>Pode</strong>
+            <span>quando for neutro e necessário</span>
+          </div>
+          <ul>
+            <li>Conteúdo meramente informativo ou de serviço ao cidadão.</li>
+            <li>Publicidade legal: editais, avisos e extratos no Diário Oficial.</li>
+            <li>Dados técnicos, painéis operacionais, agendas neutras e transparência legal.</li>
+            <li>Placa técnica de obra com objeto, valor, prazo e órgão responsável.</li>
+            <li>Material administrativo: formulários, capas, envelopes, crachás e rotinas internas.</li>
+          </ul>
+        </article>
+
+        <article class="traffic-card caution">
+          <div class="traffic-head">
+            <strong>Atenção</strong>
+            <span>exige revisão caso a caso</span>
+          </div>
+          <ul>
+            <li>Publicações de serviço em sites, portais e redes oficiais.</li>
+            <li>Eventos, operações públicas, obras e inaugurações.</li>
+            <li>Comunicação de emergência, saúde, defesa civil ou segurança.</li>
+            <li>Produção de peça sem veiculação, desde que com destino e janela documentados.</li>
+            <li>Empresas públicas com produtos em concorrência efetiva de mercado.</li>
+          </ul>
+        </article>
+
+        <article class="traffic-card no">
+          <div class="traffic-head">
+            <strong>Não Pode</strong>
+            <span>risco alto no defeso</span>
+          </div>
+          <ul>
+            <li>Publicidade institucional nova ou posts promocionais mantidos no feed.</li>
+            <li>Nome, foto, slogan, logotipo, cor, símbolo ou expressão de gestão.</li>
+            <li>Brindes, camisetas, bonés, sacolas, calendários e distribuição gratuita de bens.</li>
+            <li>Uso de equipamento, equipe, rede, estúdio, veículo ou horário público em campanha.</li>
+            <li>Show artístico pago com recurso público em inauguração ou cobertura com candidato presente.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="topics-title">
+      <div class="band-title">
+        <h2 id="topics-title">Mapa Por Tema</h2>
+        <p class="section-note">Conteúdo consolidado da cartilha e do guia rápido da SECOM/AP, organizado para percepção visual.</p>
+      </div>
+
+      <div class="topics">
+        <article class="topic">
+          <div class="topic-mark">01</div>
+          <div>
+            <h3>Redes sociais e imprensa oficial</h3>
+            <p>Perfis institucionais precisam operar sem promoção de governo, gestores, candidatos ou administrações.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Serviço ao cidadão, com texto técnico.</li>
+                  <li>Publicidade legal obrigatória.</li>
+                  <li>Vídeo pessoal sem recursos públicos.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Post institucional novo promocional.</li>
+                  <li>Manter feed antigo com divulgação de realizações.</li>
+                  <li>Seguir, curtir, comentar ou marcar candidatos.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="topic-mark">02</div>
+          <div>
+            <h3>Sites de programas e políticas públicas</h3>
+            <p>Páginas podem continuar no ar se perderem caráter publicitário e ficarem focadas em acesso, critérios e transparência.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Critérios de acesso ao programa.</li>
+                  <li>Dados técnicos e operacionais.</li>
+                  <li>Passo a passo de inscrição.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Resultados como conquista de gestão.</li>
+                  <li>Slogan de governo associado ao programa.</li>
+                  <li>Identidade visual da administração atual.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="topic-mark">03</div>
+          <div>
+            <h3>Identidade visual, marcas e suportes</h3>
+            <p>Durante o defeso, a assinatura deve ser neutra, preservando órgão e Estado, sem marca personalizadora da gestão.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Brasão do Estado do Amapá.</li>
+                  <li>Brasão da República, quando aplicável.</li>
+                  <li>Identificação neutra do órgão.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Marca ou logotipo de governo.</li>
+                  <li>Slogans, cores e símbolos de gestão.</li>
+                  <li>Fotos de autoridades em material institucional.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="topic-mark">04</div>
+          <div>
+            <h3>Eventos oficiais, obras e inaugurações</h3>
+            <p>O evento não é proibido em si. O risco está na forma de comunicar, personalizar e exibir autoridades.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Backdrop neutro com brasão.</li>
+                  <li>Comunicação técnica de operação pública.</li>
+                  <li>Placa com dados objetivos da obra.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Painel com nome, foto ou destaque de autoridade.</li>
+                  <li>Show pago em inauguração no trimestre.</li>
+                  <li>Cobertura institucional com candidato presente.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="topic-mark">05</div>
+          <div>
+            <h3>Materiais impressos, gráfica e brindes</h3>
+            <p>O problema não é apenas produzir: distribuir, afixar ou deixar material promocional acessível também consuma risco.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Impressos administrativos de rotina.</li>
+                  <li>Peça produzida sem exposição e com destino documentado.</li>
+                  <li>Termo de guarda e registro de saída.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Folder, cartaz ou banner de divulgação exposto no trimestre.</li>
+                  <li>Brindes desde 1º de janeiro.</li>
+                  <li>Criação de peça publicitária embutida em OS de gráfica.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="topic-mark">06</div>
+          <div>
+            <h3>Servidores, colaboradores e estrutura pública</h3>
+            <p>A vedação alcança bens, infraestrutura, expediente, influência funcional e recursos humanos do poder público.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Atuação funcional regular.</li>
+                  <li>Conteúdo pessoal fora do expediente e sem estrutura pública.</li>
+                  <li>Orientação formal às equipes.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Usar computador, celular, Wi-Fi ou impressora pública para campanha.</li>
+                  <li>Pressionar servidor com finalidade eleitoral.</li>
+                  <li>Ceder equipe, estúdio, viatura ou serviços da SECOM a campanha.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="topic-mark">07</div>
+          <div>
+            <h3>Despesas, contratos e mídia paga</h3>
+            <p>A cartilha exige memória de cálculo, segregação de medições e cuidado com manobras para escapar do teto.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Impulsionamento até 3/7 dentro do teto.</li>
+                  <li>Pagar veiculação ocorrida antes de 4/7.</li>
+                  <li>Serviços operacionais: clipping, pesquisa e planejamento.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Impulsionar post institucional no trimestre.</li>
+                  <li>Deslocar empenho ou liquidação para escapar do teto.</li>
+                  <li>Veicular publicidade institucional sem autorização excepcional.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="topic-mark">08</div>
+          <div>
+            <h3>Emergência, calamidade e utilidade pública</h3>
+            <p>Grave e urgente necessidade pública exige justificativa, revisão técnica e, quando necessário, autorização eleitoral prévia.</p>
+            <div class="split-list">
+              <div>
+                <span class="mini-title">Pode</span>
+                <ul>
+                  <li>Comunicar auxílio e locais de atendimento.</li>
+                  <li>Informar como acessar benefício emergencial.</li>
+                  <li>Veicular a peça aprovada, sem alteração.</li>
+                </ul>
+              </div>
+              <div>
+                <span class="mini-title no">Não pode</span>
+                <ul>
+                  <li>Valorizar rapidez, eficiência ou compromisso da gestão.</li>
+                  <li>Usar emergência como narrativa promocional.</li>
+                  <li>Publicar sem análise jurídica/SECOM quando houver dúvida.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band blue" aria-labelledby="examples-title">
+      <div class="band-title">
+        <h2 id="examples-title">Linguagem: Troque Promoção Por Serviço</h2>
+        <p class="section-note">O critério não é só citar nome de candidato. O efeito da mensagem sobre o eleitor também importa.</p>
+      </div>
+
+      <div class="examples">
+        <article class="example-column">
+          <h3>Use formulações objetivas</h3>
+          <ul class="quote-list">
+            <li>"Saiba como acessar o benefício X do programa Y."</li>
+            <li>"Vacinação gratuita começa amanhã; veja postos de atendimento."</li>
+            <li>"Serviço de emissão de documentos disponível nos seguintes endereços."</li>
+            <li>"Passo a passo para solicitar o benefício Z."</li>
+            <li>"Operação foi realizada na região X com participação dos órgãos Y e Z."</li>
+          </ul>
+        </article>
+
+        <article class="example-column no">
+          <h3>Evite linguagem de enaltecimento</h3>
+          <ul class="quote-list">
+            <li>"Governo do Amapá amplia acesso e beneficia milhares de famílias."</li>
+            <li>"Gestão entrega mais um avanço histórico para o Amapá."</li>
+            <li>"Programa X transforma a realidade do nosso Estado."</li>
+            <li>"Mais uma conquista da nossa administração."</li>
+            <li>"Resultado comprova o compromisso da gestão com o povo amapaense."</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="workflow-title">
+      <div class="band-title">
+        <h2 id="workflow-title">Fluxo Seguro De Aprovação</h2>
+        <p class="section-note">Um roteiro prático para peça, post, banner, vídeo, contrato, telão, sinalização, página ou material impresso.</p>
+      </div>
+
+      <div class="workflow">
+        <article class="step">
+          <strong>Classificar</strong>
+          <p>Defina se é publicidade, serviço, obrigação legal, material administrativo ou emergência.</p>
+        </article>
+        <article class="step">
+          <strong>Neutralizar</strong>
+          <p>Remova marcas de gestão, slogans, fotos de autoridades, cores de campanha e linguagem emocional.</p>
+        </article>
+        <article class="step">
+          <strong>Checar data</strong>
+          <p>Verifique se haverá exposição pública de 4/7 até o fim aplicável do período eleitoral.</p>
+        </article>
+        <article class="step">
+          <strong>Registrar</strong>
+          <p>Documente destino, janela de veiculação, guarda de material e orientação aos responsáveis.</p>
+        </article>
+        <article class="step">
+          <strong>Consultar</strong>
+          <p>Em caso de dúvida, acione assessoria jurídica, SECOM-AP ou PGE/AP antes de publicar.</p>
+        </article>
+        <article class="step">
+          <strong>Acompanhar</strong>
+          <p>Monitore feed, sites, impressos, espaços físicos, fornecedores e ordens da Justiça Eleitoral.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="checklist-title">
+      <div class="band-title">
+        <h2 id="checklist-title">Pontos De Verificação Antes De Publicar, Exibir Ou Distribuir</h2>
+        <p class="section-note">Roteiro estático de conferência final. Se algum ponto gerar dúvida, segure a peça e consulte.</p>
+      </div>
+
+      <div class="check-grid">
+        <div class="check-item">
+          <div class="check-number">01</div>
+          <div><strong>O conteúdo é estritamente informativo ou de serviço?</strong><span>Sem comemoração, adjetivos promocionais ou narrativa de conquista.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">02</div>
+          <div><strong>Foram removidos slogans, logotipos, cores e identidade visual de gestão?</strong><span>Use assinatura neutra do órgão ou brasão permitido.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">03</div>
+          <div><strong>Não há nome, foto, voz ou destaque de autoridade candidata?</strong><span>Evite personalização direta ou indireta.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">04</div>
+          <div><strong>Posts antigos promocionais foram arquivados ou removidos?</strong><span>Manter conteúdo acessível também pode gerar irregularidade.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">05</div>
+          <div><strong>O perfil oficial está sem interação política?</strong><span>Não seguir, curtir, comentar, compartilhar ou marcar candidatos e partidos.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">06</div>
+          <div><strong>Não foi usado equipamento, equipe, rede ou expediente público para campanha?</strong><span>Inclui computador, celular funcional, Wi-Fi, estúdio e viaturas.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">07</div>
+          <div><strong>Materiais impressos promocionais foram recolhidos até 3/7?</strong><span>Registre guarda, tiragem e saída.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">08</div>
+          <div><strong>A despesa ou OS está classificada e documentada?</strong><span>Controle teto, medição, destino e janela de veiculação.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">09</div>
+          <div><strong>Fornecedores, cerimonialistas e colaboradores receberam orientação?</strong><span>Formalize ciência para evitar execução irregular.</span></div>
+        </div>
+        <div class="check-item">
+          <div class="check-number">10</div>
+          <div><strong>Em caso de exceção, houve justificativa e autorização adequada?</strong><span>Emergência e grave necessidade pública exigem análise prévia.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark" aria-labelledby="sanctions-title">
+      <div class="band-title">
+        <h2 id="sanctions-title">Riscos E Canais De Consulta</h2>
+        <p class="section-note">Qualquer agente público pode ser responsabilizado, inclusive quem autoriza, publica ou mantém conteúdo irregular.</p>
+      </div>
+
+      <div class="sanctions">
+        <div class="sanction-list">
+          <div class="sanction">
+            <strong>Suspensão imediata</strong>
+            <span>Retirada ou paralisação do conteúdo, ação, peça, publicação ou material irregular.</span>
+          </div>
+          <div class="sanction">
+            <strong>Multa</strong>
+            <span>Aplicação pelo TRE/AP; no art. 73, pode variar de 5 a 100 mil UFIR e duplicar na reincidência.</span>
+          </div>
+          <div class="sanction">
+            <strong>Responsabilidade administrativa</strong>
+            <span>Processo administrativo disciplinar contra servidor ou responsável pela conduta.</span>
+          </div>
+          <div class="sanction">
+            <strong>Responsabilidade civil e penal</strong>
+            <span>Reparação de danos e sujeição ao Código Eleitoral e legislação penal aplicável.</span>
+          </div>
+          <div class="sanction">
+            <strong>Cassação de registro ou diploma</strong>
+            <span>Risco para candidato beneficiado quando a conduta se enquadrar nas hipóteses legais.</span>
+          </div>
+          <div class="sanction">
+            <strong>Abuso de poder e improbidade</strong>
+            <span>Apuração por uso indevido da estrutura pública, desvio de finalidade ou benefício eleitoral.</span>
+          </div>
+        </div>
+
+        <aside class="channels">
+          <h3>Em caso de dúvida, consultar</h3>
+          <div class="channel">
+            <strong>Procuradoria Geral do Estado - PGE/AP</strong>
+            <span>Licitude de conteúdos, ações, exceções e riscos de representação.</span>
+          </div>
+          <div class="channel">
+            <strong>Secretaria de Comunicação Social - SECOM-AP</strong>
+            <span>Adequação de peças, campanhas, canais digitais e materiais.</span>
+          </div>
+          <div class="channel">
+            <strong>Assessoria Jurídica da Casa Civil</strong>
+            <span>Coordenação e supervisão geral do cumprimento das normas eleitorais.</span>
+          </div>
+          <div class="channel">
+            <strong>Assessorias Jurídicas dos órgãos</strong>
+            <span>Primeira linha de consulta de cada unidade administrativa.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-logo">
+        <img src="assets/expofeira-logo-horizontal-mono.png" alt="Marca Expofeira 2026 monocromática">
+      </div>
+      <div>
+        <p>Material visual de revisão baseado apenas na Cartilha de Defeso Eleitoral 2026 da Casa Civil / SECOM-AP e no Guia Rápido da SECOM/AP anexado ao Ofício Circular nº 060101.0079.0247.0078/2026.</p>
+        <p class="small-source">Finalidade: orientar leitura, revisão e alinhamento visual. Em divergência ou caso concreto, prevalecem a legislação eleitoral, as notas técnicas, a Instrução Normativa da SECOM e a orientação jurídica competente.</p>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
